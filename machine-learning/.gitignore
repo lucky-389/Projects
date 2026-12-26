@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+data/
+outputs/
+*.npy
+*.npz
+*.csv
+*.zip
